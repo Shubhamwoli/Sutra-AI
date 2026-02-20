@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.DS_Store
+*.local
+.env
+.idea/
+.vscode/
+build/
+.agent/
+.gemini/
+*.log
+package-lock.json
+AI\ Learning\ platform/node_modules/
+AI\ Learning\ platform/dist/

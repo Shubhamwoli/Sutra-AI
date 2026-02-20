@@ -1,0 +1,10 @@
+{
+  "name": "ai-learning-platform-root",
+  "private": true,
+  "scripts": {
+    "dev": "npm run dev --prefix \"AI Learning platform\"",
+    "build": "npm run build --prefix \"AI Learning platform\"",
+    "preview": "npm run preview --prefix \"AI Learning platform\"",
+    "install:app": "npm install --prefix \"AI Learning platform\""
+  }
+}
